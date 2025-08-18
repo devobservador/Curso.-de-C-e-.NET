@@ -1,0 +1,14 @@
+C:\CursoDotNet\aula12\bin\Debug\net9.0\aula12.exe
+C:\CursoDotNet\aula12\bin\Debug\net9.0\aula12.deps.json
+C:\CursoDotNet\aula12\bin\Debug\net9.0\aula12.runtimeconfig.json
+C:\CursoDotNet\aula12\bin\Debug\net9.0\aula12.dll
+C:\CursoDotNet\aula12\bin\Debug\net9.0\aula12.pdb
+C:\CursoDotNet\aula12\obj\Debug\net9.0\aula12.GeneratedMSBuildEditorConfig.editorconfig
+C:\CursoDotNet\aula12\obj\Debug\net9.0\aula12.AssemblyInfoInputs.cache
+C:\CursoDotNet\aula12\obj\Debug\net9.0\aula12.AssemblyInfo.cs
+C:\CursoDotNet\aula12\obj\Debug\net9.0\aula12.csproj.CoreCompileInputs.cache
+C:\CursoDotNet\aula12\obj\Debug\net9.0\aula12.dll
+C:\CursoDotNet\aula12\obj\Debug\net9.0\refint\aula12.dll
+C:\CursoDotNet\aula12\obj\Debug\net9.0\aula12.pdb
+C:\CursoDotNet\aula12\obj\Debug\net9.0\aula12.genruntimeconfig.cache
+C:\CursoDotNet\aula12\obj\Debug\net9.0\ref\aula12.dll

@@ -1,0 +1,14 @@
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aula9\bin\Debug\net9.0\aula9.exe
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aula9\bin\Debug\net9.0\aula9.deps.json
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aula9\bin\Debug\net9.0\aula9.runtimeconfig.json
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aula9\bin\Debug\net9.0\aula9.dll
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aula9\bin\Debug\net9.0\aula9.pdb
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aula9\obj\Debug\net9.0\aula9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aula9\obj\Debug\net9.0\aula9.AssemblyInfoInputs.cache
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aula9\obj\Debug\net9.0\aula9.AssemblyInfo.cs
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aula9\obj\Debug\net9.0\aula9.csproj.CoreCompileInputs.cache
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aula9\obj\Debug\net9.0\aula9.dll
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aula9\obj\Debug\net9.0\refint\aula9.dll
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aula9\obj\Debug\net9.0\aula9.pdb
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aula9\obj\Debug\net9.0\aula9.genruntimeconfig.cache
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aula9\obj\Debug\net9.0\ref\aula9.dll

@@ -1,0 +1,19 @@
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aulaarray\bin\Debug\net9.0\aulaarray.exe
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aulaarray\bin\Debug\net9.0\aulaarray.deps.json
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aulaarray\bin\Debug\net9.0\aulaarray.runtimeconfig.json
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aulaarray\bin\Debug\net9.0\aulaarray.dll
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aulaarray\obj\Debug\net9.0\aulaarray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aulaarray\obj\Debug\net9.0\aulaarray.AssemblyInfoInputs.cache
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aulaarray\obj\Debug\net9.0\aulaarray.AssemblyInfo.cs
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aulaarray\obj\Debug\net9.0\aulaarray.csproj.CoreCompileInputs.cache
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aulaarray\obj\Debug\net9.0\aulaarray.dll
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aulaarray\obj\Debug\net9.0\refint\aulaarray.dll
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aulaarray\obj\Debug\net9.0\aulaarray.pdb
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aulaarray\obj\Debug\net9.0\aulaarray.genruntimeconfig.cache
+C:\Users\samue\OneDrive\Área de Trabalho\CursoDotNet\aulaarray\obj\Debug\net9.0\ref\aulaarray.dll
+C:\CursoDotNet\aulaarray\obj\Debug\net9.0\aulaarray.GeneratedMSBuildEditorConfig.editorconfig
+C:\CursoDotNet\aulaarray\obj\Debug\net9.0\aulaarray.AssemblyInfoInputs.cache
+C:\CursoDotNet\aulaarray\obj\Debug\net9.0\aulaarray.AssemblyInfo.cs
+C:\CursoDotNet\aulaarray\obj\Debug\net9.0\aulaarray.csproj.CoreCompileInputs.cache
+C:\CursoDotNet\aulaarray\obj\Debug\net9.0\aulaarray.dll
+C:\CursoDotNet\aulaarray\obj\Debug\net9.0\aulaarray.pdb
